@@ -1,0 +1,8 @@
+node_modules
+dist
+*.tsbuildinfo
+
+# agent-folders:start
+/.examples/
+/AgentContext.AGENTS.md
+# agent-folders:end
